@@ -1,0 +1,9 @@
+source "https://rubygems.org"
+
+gem "activerecord", "~> 7.2"
+gem "sqlite3",      "~> 2.1"
+
+group :test do
+  gem "minitest", "~> 5.20"
+  gem "rake"
+end

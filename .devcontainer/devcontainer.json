@@ -1,0 +1,18 @@
+{
+  "name": "Fix the N+1",
+  "image": "ghcr.io/railsfullstack-com/fix-the-n-plus-one:latest",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "Shopify.ruby-lsp"
+      ],
+      "settings": {
+        "settingsSync.ignoredExtensions": ["github.copilot", "github.copilot-chat"]
+      }
+    }
+  },
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "8gb"
+  }
+}
